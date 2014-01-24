@@ -2,3 +2,5 @@
 *.pot
 *.py[co]
 docs/_build/
+config.bat
+node_modules
